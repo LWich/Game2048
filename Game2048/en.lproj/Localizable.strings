@@ -1,0 +1,31 @@
+/* English localizations for Game2048 */
+
+"Новая игра" = "New Game";
+"Настройки" = "Settings";
+"Рекорды" = "High Scores";
+
+"СЧЕТ" = "SCORE";
+"ЛУЧШИЙ" = "BEST";
+"ХОДЫ" = "MOVES";
+
+"Поздравляем!" = "Congratulations!";
+"Продолжить" = "Continue";
+"Вы достигли 2048! Можете продолжить или начать заново." = "You've reached 2048! You can keep playing or start a new game.";
+
+"Игра окончена" = "Game Over";
+"Начать заново" = "Restart";
+"Счет: %d\nХодов: %d" = "Score: %d\nMoves: %d";
+
+"Размер игрового поля" = "Board Size";
+"Размер" = "Size";
+"Изменение размера начнет новую игру" = "Changing the size will start a new game";
+"Начать новую игру" = "Start New Game";
+
+"Пока нет рекордов" = "No records yet";
+"Очистить историю" = "Clear history";
+
+"Готово" = "Done";
+
+"%d очков" = "%d points";
+"🏆 Победа!" = "🏆 Victory!";
+
